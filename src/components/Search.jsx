@@ -16,9 +16,9 @@ export default function Search({
 
     useEffect(() => {
         if (searchVisible) {
-            document.querySelector('#root').style.overflow = "hidden"
+            document.querySelector('.site-wrap').style.overflow = "hidden"
         } else {
-            document.querySelector('#root').style.overflow = "auto"
+            document.querySelector('.site-wrap').style.overflow = "auto"
         }
     }, [searchVisible])
 

@@ -27,7 +27,7 @@ function App() {
     const typingTimer = setTimeout(() => {
       setLoading(true)
 
-      fetch("http://localhost:3001/api/igdb", {
+      fetch("https://gamerecs.onrender.com/api/igdb", {
         method: 'POST',
         headers: {
           'Accept': 'application/json',
@@ -89,7 +89,7 @@ function App() {
   }
 
   return (
-    <>
+    <div className='site-wrap'>
       <Header />
 
       <Search
@@ -115,7 +115,7 @@ function App() {
         removeSelectedGame={removeSelectedGame}
         error={error}
       />
-    </>
+    </div>
   )
 }
 

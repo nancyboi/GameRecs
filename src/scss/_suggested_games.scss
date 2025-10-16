@@ -15,6 +15,7 @@
         display: flex;
         align-items: center;
         justify-content: center;
+        padding: 0px 16px;
 
         button {
             font-size: 24px;
@@ -35,10 +36,14 @@
     &.suggested-games-visible {
         height: calc(100vh - 210px);
         overflow: scroll;
+
+        @media screen and (max-width: 650px) {
+            height: calc(100vh - 310px);
+        }
     }
 
     .games-list {
-        padding: 0px 0px 64px 0px;
+        padding: 0px 16px 64px 16px;
     }
 }
 
@@ -60,4 +65,9 @@
         border: none;
         color: white;
     }
+}
+
+.getting-game-suggestions {
+    display: flex;
+    flex-direction: column;
 }
