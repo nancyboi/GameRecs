@@ -1,0 +1,19 @@
+h1 {
+    font-family: "Goldman", sans-serif;
+    font-weight: 700;
+    margin: 0;
+    display: flex;
+    gap: 16px;
+}
+
+header {
+    padding: 16px;
+    filter: drop-shadow(2px 4px 6px #00000050);
+    background: #2d2b33;
+    border-radius: 0 0 16px 16px;
+
+    svg{
+        max-width: 40px;
+        fill: white;
+    }
+}

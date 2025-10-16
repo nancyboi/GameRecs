@@ -1,0 +1,63 @@
+.suggested-games-section {
+    position: fixed;
+    width: 100%;
+    padding: 0;
+    background-color: #171719de;
+    backdrop-filter: blur(3px);
+    border-radius: 32px 32px 0 0;
+    filter: drop-shadow(2px 4px 6px #00000050);
+    min-height: 128px;
+    transition: all .3s;
+    bottom: 0;
+
+    .button-wrap {
+        height: 128px;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+
+        button {
+            font-size: 24px;
+            padding: 16px 32px;
+            width: 100%;
+            font-weight: 900;
+            border-radius: 8px;
+            background-color: #347b2d;
+            border: none;
+            color: white;
+        }
+    }
+
+    &.suggested-games-hidden {
+        height: 128px;
+    }
+
+    &.suggested-games-visible {
+        height: calc(100vh - 210px);
+        overflow: scroll;
+    }
+
+    .games-list {
+        padding: 0px 0px 64px 0px;
+    }
+}
+
+.suggested-game-close-button {
+    padding: 16px;
+    position: sticky;
+    top: 0;
+    background-color: #17171acc;
+    align-self: flex-end;
+    display: flex;
+    justify-content: flex-end;
+    z-index: 1;
+    backdrop-filter: blur(3px);
+
+    &>button {
+        display: flex;
+        align-items: center;
+        background: none;
+        border: none;
+        color: white;
+    }
+}

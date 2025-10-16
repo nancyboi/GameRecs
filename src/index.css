@@ -1,0 +1,19 @@
+body{
+  background: #232129;
+  color: white;
+  margin: 0;
+  font-family: "Inter", sans-serif;
+}
+
+h1, h2, h3, h4{
+  font-weight: 900;
+}
+
+#root{
+  position: relative;
+  height: 100vh;
+}
+
+button:hover{
+  cursor: pointer;
+}
